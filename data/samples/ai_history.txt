@@ -1,0 +1,13 @@
+A Brief History of Artificial Intelligence
+
+The concept of AI dates back to ancient myths, but modern AI began in the 1950s.
+- 1950: Alan Turing publishes "Computing Machinery and Intelligence," proposing the Turing Test.
+- 1956: The Dartmouth Conference coins the term "Artificial Intelligence."
+- 1960s-1970s: Early AI programs like ELIZA (chatbot) and SHRDLU (natural language understanding).
+- AI Winters: Periods of reduced funding in the 1970s and 1980s due to overhyped expectations.
+- 1997: IBM's Deep Blue defeats chess champion Garry Kasparov.
+- 2010s: Rise of deep learning with neural networks, powered by big data and GPUs.
+- 2020s: Generative AI like GPT models revolutionize content creation.
+
+Key figures: John McCarthy, Marvin Minsky, Geoffrey Hinton.
+Future: Ethical AI, AGI pursuits by companies like xAI.

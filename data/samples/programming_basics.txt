@@ -1,0 +1,13 @@
+Basics of Python Programming
+
+Python is a high-level, interpreted language great for beginners.
+
+- Variables: x = 5; name = "Alice"
+- Data Types: int, float, str, list, dict.
+- Loops: for i in range(10): print(i)
+- Conditionals: if x > 0: print("Positive")
+- Functions: def greet(name): return f"Hello, {name}!"
+- Libraries: Import numpy for math, pandas for data.
+
+Tips: Practice on platforms like LeetCode. Indentation matters!
+Common Error: Forgetting colons after if/for/def.

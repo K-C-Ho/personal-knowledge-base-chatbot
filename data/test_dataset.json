@@ -1,0 +1,164 @@
+{
+  "dataset": [
+    {
+      "query": "When was the term 'Artificial Intelligence' coined?",
+      "ground_truth": "The term 'Artificial Intelligence' was coined at the Dartmouth Conference in 1956."
+    },
+    {
+      "query": "Who defeated Garry Kasparov in chess in 1997?",
+      "ground_truth": "IBM's Deep Blue defeated Garry Kasparov in chess in 1997."
+    },
+    {
+      "query": "What are the key ingredients for a basic avocado toast?",
+      "ground_truth": "The ingredients are 1 ripe avocado, 2 slices whole-grain bread, lemon juice, salt, and pepper."
+    },
+    {
+      "query": "How long should a beginner exercise per session when starting out?",
+      "ground_truth": "Beginners should start with 20-30 minutes of exercise 3 times a week."
+    },
+    {
+      "query": "What is the deepest point in the ocean called and how deep is it?",
+      "ground_truth": "The deepest ocean point is the Mariana Trench at 11 km."
+    },
+    {
+      "query": "What is the Pomodoro Technique?",
+      "ground_truth": "The Pomodoro Technique involves working for 25 minutes followed by a 5-minute break, repeated."
+    },
+    {
+      "query": "Name three key figures in the history of AI.",
+      "ground_truth": "Key figures include John McCarthy, Marvin Minsky, and Geoffrey Hinton."
+    },
+    {
+      "query": "What was the Cognitive Revolution according to Harari in Sapiens?",
+      "ground_truth": "Around 70,000 years ago, Homo sapiens developed new cognitive abilities allowing fictional thinking, myths, and large-scale cooperation."
+    },
+    {
+      "query": "Why does Harari call the Agricultural Revolution 'history’s biggest fraud'?",
+      "ground_truth": "It led to more work, worse nutrition, and population growth that made returning to foraging impossible, despite the common belief that it improved life."
+    },
+    {
+      "query": "How do you define a function in Python?",
+      "ground_truth": "Use 'def' followed by the function name and parameters, e.g., def greet(name): return f'Hello, {name}!'"
+    },
+    {
+      "query": "What is a list comprehension in Python? Give an example.",
+      "ground_truth": "A concise way to create lists, e.g., [x**2 for x in range(10)] creates a list of squares from 0 to 9."
+    },
+    {
+      "query": "What is the best time of year to visit Italy to avoid crowds?",
+      "ground_truth": "Spring (April-June) or Fall (September-October) are the best times to avoid crowds."
+    },
+    {
+      "query": "Name three must-visit places in central Italy.",
+      "ground_truth": "Florence, Tuscany, and Rome are key places in central Italy."
+    },
+    {
+      "query": "How many hours of sleep are recommended for adults?",
+      "ground_truth": "7-9 hours of sleep per night are recommended."
+    },
+    {
+      "query": "What is the Eisenhower Matrix used for?",
+      "ground_truth": "The Eisenhower Matrix is used to prioritize tasks by urgency and importance."
+    },
+    {
+      "query": "What happened during the first AI Winter?",
+      "ground_truth": "The first AI Winter (1974-1980) involved funding cuts due to unmet expectations, such as failures in machine translation."
+    },
+    {
+      "query": "Which company developed AlphaGo?",
+      "ground_truth": "AlphaGo was developed by DeepMind."
+    },
+    {
+      "query": "What is the main ingredient in a green smoothie from the recipes document?",
+      "ground_truth": "The ingredients include spinach, banana, almond milk, and chia seeds."
+    },
+    {
+      "query": "What bodyweight exercises are recommended for beginners?",
+      "ground_truth": "Recommended bodyweight exercises include push-ups, squats, and planks."
+    },
+    {
+      "query": "When did the Industrial Revolution begin?",
+      "ground_truth": "The Industrial Revolution began in the 18th-19th centuries."
+    },
+    {
+      "query": "How do you handle files in Python safely?",
+      "ground_truth": "Use the 'with open' context manager, e.g., with open('file.txt', 'r') as f: content = f.read()"
+    },
+    {
+      "query": "What personal reflection is mentioned about the Japan trip?",
+      "ground_truth": "Japan blends tradition and modernity perfectly, and the traveler wants to return for Hokkaido."
+    },
+    {
+      "query": "Humans share how much DNA with chimpanzees?",
+      "ground_truth": "Humans share 98.8% DNA with chimpanzees."
+    },
+    {
+      "query": "What quote from Stephen Covey is in the productivity document?",
+      "ground_truth": "'The key is not to prioritize what’s on your schedule, but to schedule your priorities.'"
+    },
+    {
+      "query": "Who founded xAI?",
+      "ground_truth": "Elon Musk founded xAI."
+    },
+    {
+      "query": "What is the Blue Zones lesson on longevity?",
+      "ground_truth": "Lessons include plant-based diet, purpose (ikigai), community, and moderate exercise."
+    },
+    {
+      "query": "Which Python libraries are recommended for data processing?",
+      "ground_truth": "Pandas for data manipulation and NumPy for numerical operations."
+    },
+    {
+      "query": "What is the recommended daily water intake?",
+      "ground_truth": "2-3 liters of water per day."
+    },
+    {
+      "query": "Name one regional Italian food specialty from the south.",
+      "ground_truth": "Authentic pizza from Naples or seafood from the south."
+    },
+    {
+      "query": "What is Dunbar's number mentioned in Sapiens?",
+      "ground_truth": "Dunbar's number is around 150, the limit for stable social relationships in small bands before the Cognitive Revolution."
+    },
+    {
+      "query": "When was Python created and by whom?",
+      "ground_truth": "Python was created in 1991 by Guido van Rossum."
+    },
+    {
+      "query": "What is the main focus of xAI according to the AI history document?",
+      "ground_truth": "xAI was founded to understand the universe."
+    },
+    {
+      "query": "What is the JR Pass used for in Japan?",
+      "ground_truth": "The JR Pass is used for unlimited travel on most JR trains, including bullet trains."
+    },
+    {
+      "query": "Why is indentation important in Python?",
+      "ground_truth": "Indentation defines code blocks in Python; incorrect indentation causes errors."
+    },
+    {
+      "query": "What is the Harvard Grant Study conclusion on happiness?",
+      "ground_truth": "Relationships are the key to happiness."
+    },
+    {
+      "query": "Which famous painting should you book tickets early for in Milan?",
+      "ground_truth": "The Last Supper by Leonardo da Vinci."
+    },
+    {
+      "query": "What is a common mistake beginners make in fitness?",
+      "ground_truth": "Overtraining without listening to the body."
+    },
+    {
+      "query": "What is the purpose of the 'try-except' block in Python?",
+      "ground_truth": "To handle errors gracefully without crashing the program."
+    },
+    {
+      "query": "Name one myth debunked in the health guide.",
+      "ground_truth": "Detox diets are unnecessary because the liver and kidneys handle detoxification."
+    },
+    {
+      "query": "What is the capital of the Renaissance according to the Italy guide?",
+      "ground_truth": "Florence is considered the cradle of the Renaissance."
+    }
+  ]
+}
