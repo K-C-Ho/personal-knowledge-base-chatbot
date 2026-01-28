@@ -77,15 +77,18 @@ The app will open at `http://localhost:8501`.
 │   ├── ingest.py         # Document loading, chunking, embedding
 │   ├── retrieval.py      # FAISS index queries and context retrieval
 │   ├── prompts.py        # Prompt templates and engineering
-│   └── agents.py         # Tool integration and agent routing
+│   ├── agents.py         # Tool integration and agent routing
+│   └── session.py        # Session and chat history management
 ├── tests/
 │   ├── __init__.py
 │   ├── test_ingest.py    # Tests for document ingestion
 │   ├── test_retrieval.py # Tests for retrieval module
-│   └── test_prompts.py   # Tests for prompt utilities
+│   ├── test_prompts.py   # Tests for prompt utilities
+│   └── test_session.py   # Tests for session management
 └── data/
     ├── documents/        # Input documents (user-provided)
-    └── faiss_index/      # FAISS vector index (auto-created)
+    ├── faiss_index/      # FAISS vector index (auto-created)
+    └── samples/          # Sample documents for testing
 ```
 
 ## Running Tests
@@ -122,9 +125,9 @@ Edit `.env` to customize:
 4. Send to Ollama LLM for generation.
 5. Return response to user.
 
-### Tools (Future)
+### Tools
 - **Web Search**: DuckDuckGo (no API key required).
-- **Calculator**: Basic math operations.
+- **Calculator**: Mathematical calculations using asteval.
 
 ## Troubleshooting
 
@@ -135,9 +138,9 @@ ollama serve
 ```
 
 ### Out of Memory
-- Use a smaller model: `ollama pull llama3.1:7b` or `ollama pull mistral`
+- Use a smaller model: `ollama pull llama3.2:3b` or `ollama pull mistral`
 - Reduce `CHUNK_SIZE` in `.env`.
-- Use CPU-optimized quantization: `ollama pull llama3.1:7b-q4_0`
+- Use CPU-optimized quantization: `ollama pull llama3.1:8b-q4_0`
 
 ### Index Not Found
 Run document ingestion first via the Streamlit UI or:
